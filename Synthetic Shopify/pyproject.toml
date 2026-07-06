@@ -1,0 +1,15 @@
+[project]
+name = "synthetic-shopify"
+version = "0.1.0"
+description = "Synthetic D2C apparel commerce dataset generator"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "pandas",
+    "faker",
+    "python-dateutil",
+    "pyarrow",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
